@@ -1,0 +1,33 @@
+{
+  "cdnLauncher": "https://YOUR-HOST/launcher",
+  "cdnCache": "https://github.com/mmhmdbdalrhym844-lab/Data/releases/download/v1.0.0/RESPECT_MOBILE.zip",
+  "rss": "https://YOUR-HOST/rss.json",
+  "versionHash": "1",
+  "packageName": "com.touch.mobile.dark",
+  "projectName": "RESPECT ROLEPLAY",
+  "launcher": {
+    "appVersion": "1.0",
+    "name": "launcher.apk",
+    "hash": "",
+    "bytes": 0,
+    "size": "0 MB"
+  },
+  "servers": [
+    {
+      "id": 1,
+      "show": true,
+      "version": "0.3.7",
+      "sampVersion": "0.3.7",
+      "icon": "",
+      "events": [],
+      "slot": 200,
+      "bonus": false,
+      "name": "RESPECT ROLEPLAY",
+      "description": "RESPECT RP",
+      "address": "151.241.103.52:7777"
+    }
+  ],
+  "filesContinue": [],
+  "cacheMode": [],
+  "cache": []
+}
