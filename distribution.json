@@ -6,7 +6,7 @@
   "packageName": "com.touch.mobile.dark",
   "projectName": "RESPECT ROLEPLAY",
   "launcher": {
-    "appVersion": "1.0",
+    "appVersion": "9.0",
     "name": "launcher.apk",
     "hash": "",
     "bytes": 0,
@@ -16,15 +16,15 @@
     {
       "id": 1,
       "show": true,
-      "version": "0.3.7",
-      "sampVersion": "0.3.7",
+      "version": "0.4.7",
+      "sampVersion": "0.4.7",
       "icon": "",
       "events": [],
       "slot": 200,
       "bonus": false,
       "name": "RESPECT ROLEPLAY",
       "description": "RESPECT RP",
-      "address": "151.241.103.52:7777"
+      "address": "1.1.1:7777"
     }
   ],
   "filesContinue": [],
