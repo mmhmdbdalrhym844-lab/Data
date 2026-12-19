@@ -1,0 +1,10 @@
+{
+  "resources_zip_url": "رابط ZIP",
+  "updates": [
+    {
+      "name": "GTA IMG",
+      "download_url": "رابط الملف",
+      "destination": "models/gta.img"
+    }
+  ]
+}
