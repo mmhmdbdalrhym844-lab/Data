@@ -7,7 +7,7 @@
   "resources_zip_url": "77bEhthRwiDbpEsvauKM1ZmQue8BOilxVKZIpM+C095WykoDm0E/oCiD5H0c1YZQGTxIhxTtZcteX1vzS2DHiouITZnVrj9vcqvh/ZjuVSt/ndMlsoU4Q6zaVpexyFH2p/XfPQngFQzjSsBgPMuQ+eAv7vc=",
   "gpu_type": "all",
   "verify_files": [
-    {"path": "texdb/gta_int/gta_int.pvr.dat", "size": 48441188},
+    {"path": "texdb/gta_int.img", "size": 44836864},
     {"path": "texdb/gta3.img", "size": 283521024}
   ],
   "files": []
