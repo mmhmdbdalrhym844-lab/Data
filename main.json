@@ -4,7 +4,11 @@
   "game_version": "2.10",
   "resource_version": "1.0.0",
   "resource_version_code": 1,
-  "resources_zip_url": "MXWML4eOC8Kt1T9E9PFb7zfDZl7qKfOf2Km8ejDB6/7+jdfrKieyVZKm0yl9hhICyd5w64fd1N8gF5IdrzhcgZ7rrGZJkTCgq0OR3rEs90brRC8okAKQENmz1Ui0+c0lTh+Mi+QSD03ltoAHj32fmVtgMmU=",
+  "resources_zip_url": "77bEhthRwiDbpEsvauKM1ZmQue8BOilxVKZIpM+C095WykoDm0E/oCiD5H0c1YZQGTxIhxTtZcteX1vzS2DHiouITZnVrj9vcqvh/ZjuVSt/ndMlsoU4Q6zaVpexyFH2p/XfPQngFQzjSsBgPMuQ+eAv7vc=",
   "gpu_type": "all",
+  "verify_files": [
+    {"path": "texdb/gta_int/gta_int.pvr.dat", "size": 48441188},
+    {"path": "texdb/gta3.img", "size": 283521024}
+  ],
   "files": []
 }
