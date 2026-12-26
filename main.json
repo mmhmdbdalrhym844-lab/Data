@@ -8,8 +8,8 @@
   "gpu_type": "all",
   "verify_files": [
     {
-      "path": "SAMP/gta3.img",
-      "size": 0
+      "path": "texdb/gta3.img",
+      "size": 283521024
     },
     {
       "path": "texdb/gta3/gta3.dxt.tmb",
